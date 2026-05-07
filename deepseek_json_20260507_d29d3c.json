@@ -1,0 +1,18 @@
+{
+  "name": "CMYK 色彩对比分析",
+  "short_name": "CMYK对比",
+  "description": "原稿色与印刷色对比，提供专业调色建议",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f3f0",
+  "theme_color": "#c7492a",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
